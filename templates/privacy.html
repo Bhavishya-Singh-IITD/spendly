@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Privacy Policy — Spendly{% endblock %}
+
+{% block content %}
+
+<section class="terms-section">
+    <div class="terms-container">
+
+        <div class="auth-header">
+            <div class="hero-badge">Legal</div>
+            <h1 class="auth-title">Privacy Policy</h1>
+            <p class="auth-subtitle">Last updated: December 2026</p>
+        </div>
+
+        <div class="terms-card">
+
+            <div class="terms-item">
+                <h2 class="terms-heading"><span class="terms-num">1</span>Data We Collect</h2>
+                <p>
+                    We collect only what we need to run Spendly:
+                </p>
+                <ul>
+                    <li>Account details: your name, email address and password
+                        (stored in a protected form, never as plain text).</li>
+                    <li>Expense data you enter: amounts, categories, dates and
+                        descriptions.</li>
+                    <li>Basic technical data, such as your browser type and IP
+                        address, which web servers record in the normal course
+                        of operation.</li>
+                </ul>
+            </div>
+
+            <div class="terms-item">
+                <h2 class="terms-heading"><span class="terms-num">2</span>How We Use Your Data</h2>
+                <p>
+                    We use your data to create and secure your account, to store and
+                    display your expenses, and to produce the summaries and filters
+                    you see in the app. We do not sell your personal data, and we do
+                    not use your expense data for advertising.
+                </p>
+            </div>
+
+            <div class="terms-item">
+                <h2 class="terms-heading"><span class="terms-num">3</span>Data Storage</h2>
+                <p>
+                    Your data is stored in the application's database. We take
+                    reasonable steps to protect it, but no method of storage or
+                    transmission is completely secure. We keep your data while your
+                    account is active, and you can ask us to delete your account and
+                    its data at any time.
+                </p>
+            </div>
+
+            <div class="terms-item">
+                <h2 class="terms-heading"><span class="terms-num">4</span>Third Party Services</h2>
+                <p>
+                    Spendly loads its fonts from Google Fonts. When your browser
+                    requests them, Google may receive technical information such as
+                    your IP address. We do not currently use advertising or
+                    analytics trackers. If we add any third party service in the
+                    future, we will update this policy.
+                </p>
+            </div>
+
+            <div class="terms-item">
+                <h2 class="terms-heading"><span class="terms-num">5</span>Contact Us</h2>
+                <p>
+                    If you have questions about this policy, or want your data
+                    changed or deleted, email us at
+                    <a href="mailto:privacy@spendly.example">privacy@spendly.example</a>.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="terms-back">
+            <a href="{{ url_for('landing') }}" class="btn-ghost">← Back to home</a>
+        </p>
+
+    </div>
+</section>
+
+{% endblock %}
